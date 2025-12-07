@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background:  url("https://picsum.photos/1200/800?blur=3") no-repeat center/cover;
+}
+
+header {
+    background: #4CAF50;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.content {
+    padding: 20px;
+    background: white ;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: #fff;
+}
+.banner {
+    width: 100%;
+    display: block;
+    border-bottom: 5px solid #4CAF50;
+}
+header {
+    background: #4CAF50;
+header {
+    background: #2196F3;
+nav {
+    background: #1565C0;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+header h1 {
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
